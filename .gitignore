@@ -1,0 +1,10 @@
+# Credenciales: nunca se suben al repositorio
+token.txt
+.env
+
+# Archivos temporales
+__pycache__/
+.ipynb_checkpoints/
+~$*.xlsx
+~$*.pptx
+anaconda_projects/
